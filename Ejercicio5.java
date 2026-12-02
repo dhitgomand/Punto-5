@@ -1,8 +1,11 @@
 public class Ejercicio5 {
     public static void main(String[] args){
-        for (Integer i=320; i<= 100; i-=20){
-            System.out.println(i);
+        Integer numero=320;
+        do{
+            System.out.println(numero);
+            numero=numero-20;
         }
-    }
+        while(numero>=160);
     }
 }
+
